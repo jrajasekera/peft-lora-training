@@ -14,7 +14,15 @@ An agent skill providing comprehensive guidance for parameter-efficient fine-tun
 
 ## Installation
 
-Copy this skill into your agent's skills directory:
+### Hermes Agent
+
+```bash
+hermes skills install jrajasekera/peft-lora-training/skills/peft-lora-training
+```
+
+### Manual
+
+Copy the `skills/peft-lora-training/` directory into your agent's skills directory:
 
 ```
 your-project/
@@ -25,15 +33,12 @@ your-project/
       ...
 ```
 
-Or for other agent frameworks, place the skill directory where your framework discovers skills.
-
 ## Structure
 
 ```
-peft-lora-training/
+skills/peft-lora-training/
   SKILL.md              # Main skill instructions
   skill.yaml            # Metadata
-  README.md             # This file
   references/
     lora-fundamentals.md        # What LoRA is, how it works
     peft-methods.md             # Comparison of PEFT methods
