@@ -1,0 +1,18 @@
+name: peft-lora-training
+version: 1.0.0
+description: "PEFT & LoRA Training Guide — parameter-efficient fine-tuning for LLMs and image models"
+author: Community
+license: MIT
+tags:
+  - machine-learning
+  - fine-tuning
+  - lora
+  - peft
+  - qlora
+  - training
+dependencies:
+  recommended:
+    - peft>=0.13.0
+    - transformers>=4.45.0
+    - torch>=2.0.0
+    - bitsandbytes>=0.43.0
